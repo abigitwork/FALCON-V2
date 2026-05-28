@@ -1,0 +1,69 @@
+====================================================
+  FALCON — Pre-Zip Checklist
+====================================================
+
+MUST INCLUDE IN ZIP:
+[ ] run_falcon.bat
+[ ] setup_env.py  
+[ ] requirements.txt
+[ ] config.py
+[ ] module_schemas.py
+[ ] integration_bridge.py
+[ ] health_monitor_api.py
+[ ] master_dashboard.py
+[ ] drone_telemetry_client.py
+[ ] kalman_filter.py
+[ ] data_preprocessor.py
+[ ] anomaly_detector.py
+[ ] health_model.py
+[ ] fault_injector.py
+[ ] crash_tester.py
+[ ] training\train_model.py       ← model retraining
+[ ] training\generate_dataset.py  ← dataset generator
+[ ] test_system.py
+[ ] window_manager.py
+[ ] report_updater.py
+[ ] lstm_health_model.pth     ← model weights
+[ ] Visual AI\vision_server.py
+[ ] Visual AI\vision_app.py
+[ ] FALCON_project_report.md
+[ ] FALCON_README.txt
+[ ] FALCON_zip_checklist.txt
+[ ] RUN_INSTRUCTIONS_NEW_PC.txt
+
+DO NOT INCLUDE IN ZIP:
+[ ] .env                      ← machine-specific
+[ ] __pycache__\              ← auto-generated
+[ ] *.pyc                     ← auto-generated
+[ ] FALCON_session_log.txt    ← runtime log
+[ ] models_cache\             ← too large (HuggingFace)
+  NOTE: models auto-download on first run via setup_env.py
+[ ] app.py                    ← legacy dashboard (removed in cleanup)
+[ ] yolov8n.pt                ← vision weights (removed in cleanup — auto-downloaded)
+[ ] data\                     ← synthetic training CSVs (removed in cleanup — synthetic training data)
+[ ] blocks_preview.png        ← preview image (removed in cleanup)
+
+ON RECEIVING MACHINE — STEP BY STEP:
+1. Extract zip to any folder (no spaces in path recommended)
+2. Install Python 3.10+ from python.org
+   CHECK "Add Python to PATH" during install
+3. Double-click run_falcon.bat
+4. First run auto-installs all dependencies (~5 min)
+5. Browser opens at http://localhost:8501
+6. Done!
+
+KNOWN FIRST-RUN DOWNLOADS:
+- pip packages from requirements.txt (~500MB)
+- Segformer model from HuggingFace (~200MB)
+Total first-run download: ~700MB
+After first run: fully offline capable
+
+TROUBLESHOOTING NEW PC:
+- "python not found"     → reinstall Python, check PATH
+- "pip not found"        → python -m pip install ...
+- "port in use"          → restart PC or change port in config.py
+- "module not found"     → run: pip install -r requirements.txt
+- "CUDA error"           → torch runs on CPU, ignore GPU warnings
+- Vision shows OFFLINE   → HuggingFace model still downloading
+
+====================================================

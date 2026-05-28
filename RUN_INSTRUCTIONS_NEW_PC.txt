@@ -1,0 +1,113 @@
+========================================================================
+             FALCON — RUNNING ON A NEW PC (INSTRUCTIONS)
+========================================================================
+
+Follow these steps to extract, configure, and launch the FALCON Predictive 
+Health Monitoring & Sensor Fusion Dashboard on another PC.
+
+------------------------------------------------------------------------
+1. PREREQUISITES & SYSTEM REQUIREMENTS
+------------------------------------------------------------------------
+- Operating System: Windows 10 or 11
+- Internet Connection: REQUIRED for the FIRST RUN ONLY. 
+  (The setup script will auto-download all required libraries and AI model 
+  weights. Subsequent runs can be executed completely offline.)
+- Python: Version 3.10 or 3.11 is highly recommended.
+
+------------------------------------------------------------------------
+2. STEP-BY-STEP DEPLOYMENT GUIDE
+------------------------------------------------------------------------
+
+STEP 1: Extract the Zip Package
+   - Copy the "Falcon V1.zip" file to the destination computer.
+   - Extract the contents of the ZIP file to a folder of your choice.
+   - *Compatibility*: Folder paths containing spaces are now fully supported! You can extract it to any directory.
+
+STEP 2: Install Python (If not already installed)
+   - Go to https://www.python.org/downloads/ and download Python 3.10.x or 3.11.x.
+   - Run the installer.
+   - IMPORTANT: Make sure to CHECK the box that says:
+     "Add python.exe to PATH"
+     before clicking "Install Now". If you miss this, python commands will 
+     not run from the launcher.
+
+STEP 3: Install Prerequisite Autopilot Libraries (MANDATORY)
+   - Open Command Prompt (cmd) inside your extracted project folder.
+   - Run these two commands one by one to pre-satisfy AirSim's build hooks:
+     
+     pip install msgpack-rpc-python
+     
+     pip install airsim
+
+STEP 4: Launch the Setup & Application
+   - Double-click the "run_falcon.bat" file in the extracted folder.
+   - A Command Prompt window will open and automatically initiate 
+     "setup_env.py".
+   - During this first run, the setup script will:
+     1. Verify your Python version.
+     2. Install all remaining required dependencies (Pillow, Streamlit, FastAPI, etc.).
+     3. Detect and download the YOLOv8 vision weights (yolov8n.pt).
+     4. Pre-cache the Segformer image segmentation and Salesforce BLIP models.
+     5. Retrieve your local machine's IP address and create a custom ".env" config.
+   - Note: The initial setup may take 3 to 10 minutes depending on your 
+     internet connection speed.
+
+STEP 5: Access the Dashboard
+   - Once the setup finishes, the batch launcher will automatically start 
+     the APIs and Streamlit dashboard.
+   - A web browser tab will automatically open at:
+     http://localhost:8501
+   - Done! You can now interact with the drone's health metrics and inject 
+     faults using the sidebar control panel.
+
+------------------------------------------------------------------------
+3. RUNNING CO-DESIGNED TEAMMATE PLUGINS (OPTIONAL)
+------------------------------------------------------------------------
+FALCON is built using modular "Lego blocks" which seamlessly connect when 
+your teammates' servers are online. To run their plugins:
+
+- Abi (Visual AI Module):
+  Started automatically by "run_falcon.bat" on port 8002.
+  - Active AirSim connection: Run "Blocks.exe" first (AirSim environment)
+    and then toggle "AirSim Live Link" in the dashboard sidebar.
+  - Offline mode: If AirSim is not running, the module automatically uses
+    built-in image rotation fallbacks (zero crashes).
+
+- Sruthy (Decision Engine / Safe Landing):
+  - In a new terminal, navigate to the folder and run:
+    python "Decision Engine/decision_engine.py"
+  - The dashboard will auto-detect the engine on port 8001.
+
+- Sijadh (Flight Control & Telemetry):
+  - In a new terminal, navigate to the folder and run:
+    python "Flight Control/flight_controller.py"
+  - The dashboard will auto-detect the flight controller on port 8003.
+
+------------------------------------------------------------------------
+4. TROUBLESHOOTING COMMON PROBLEMS
+------------------------------------------------------------------------
+Q: Terminal closes immediately or says "python is not recognized".
+A: Python is not added to your Windows PATH. Re-run the Python installer, 
+   select "Modify", check "Add python.exe to PATH", and click update.
+
+Q: Screen is black or dashboard shows blank charts on startup.
+A: Simply refresh your web browser tab (press F5). Sometimes the browser 
+   loads faster than the local telemetry client starts streaming.
+
+Q: Port already in use / Connection errors.
+A: Restart your PC or close any other command line windows that might be 
+   running web servers. You can also modify module port configurations 
+   in "config.py" if there are persistent conflicts.
+
+------------------------------------------------------------------------
+5. ADVANCED — MODEL RETRAINING
+------------------------------------------------------------------------
+The LSTM neural network model ("lstm_health_model.pth") comes pre-trained 
+and is included in the package. If you ever need to retrain it from scratch:
+1. Open a terminal inside the project directory.
+2. Run:
+   cd training
+   python generate_dataset.py
+   python train_model.py
+3. This is only necessary if the model file is lost or corrupted.
+========================================================================

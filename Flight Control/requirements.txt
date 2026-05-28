@@ -1,0 +1,35 @@
+# FALCON Drone Capstone Project Requirements
+# Python 3.10+ required
+# Tested on Windows 10/11
+# Unified requirements for dashboard, APIs, and AI models
+
+# Core & Simulator Communication
+airsim
+requests>=2.31.0
+python-dotenv
+
+# API & Web Server
+fastapi>=0.100.0
+uvicorn>=0.22.0
+
+# Dashboard & UI
+streamlit>=1.32.0
+matplotlib>=3.7.0
+seaborn
+Pillow>=10.0.0
+
+# Machine Learning & AI
+torch>=2.0.0
+torchvision
+transformers>=4.40.0
+safetensors>=0.4.3
+ultralytics
+scikit-learn
+joblib
+
+# Data Science
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Computer Vision
+opencv-contrib-python>=4.8.0

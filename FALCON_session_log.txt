@@ -1,0 +1,50 @@
+[16:47:19.237] [AIRSIM] Drone moved to x:70.66 y:-30.79 z:38.53
+[16:47:19.237] [WARN] [ANOMALY DETECTED] HIGH VIBRATION is active
+[16:47:20.628] [AIRSIM] Drone moved to x:70.66 y:-30.79 z:46.91
+[16:47:20.629] [INFO] Heartbeat — Alt: 136.10m | Battery: 15.88V | Health Score: 80.0% | Alert: NORMAL
+[16:47:22.046] [WARN] [SCORE CHANGE] 80.0% → 66.5% (↓13.5%)
+[16:47:22.046] [INFO] [STATE CHANGE] NORMAL → WARNING
+[16:47:22.046] [AIRSIM] Drone moved to x:70.66 y:-30.79 z:48.59
+[16:47:23.374] [WARN] [SCORE CHANGE] 66.5% → 50.3% (↓16.2%)
+[16:47:23.374] [AIRSIM] Drone moved to x:70.72 y:-30.70 z:50.62
+[16:47:23.374] [WARN] [ANOMALY DETECTED] UNSTABLE ATTITUDE is active
+[16:47:24.929] [WARN] [SCORE CHANGE] 50.3% → 41.7% (↓8.6%)
+[16:47:24.929] [EMERGENCY] [STATE CHANGE] WARNING → EMERGENCY_LANDING
+[16:47:24.929] [AIRSIM] Drone moved to x:74.94 y:-26.23 z:49.05
+[16:47:26.378] [INFO] [SCORE CHANGE] 41.7% → 68.3% (↑26.6%)
+[16:47:26.379] [INFO] [STATE CHANGE] EMERGENCY_LANDING → WARNING
+[16:47:26.379] [AIRSIM] Drone moved to x:76.10 y:-25.41 z:48.98
+[16:47:26.379] [INFO] Heartbeat — Alt: 143.26m | Battery: 15.81V | Health Score: 68.3% | Alert: WARNING
+[16:47:27.933] [AIRSIM] Drone moved to x:76.76 y:-25.19 z:49.14
+[16:47:31.484] [INFO] [SCORE CHANGE] 68.3% → 75.5% (↑7.2%)
+[16:47:31.484] [INFO] [STATE CHANGE] WARNING → NORMAL
+[16:47:31.484] [INFO] Heartbeat — Alt: 141.27m | Battery: 15.79V | Health Score: 75.5% | Alert: NORMAL
+[16:47:37.055] [INFO] [SCORE CHANGE] 75.5% → 100.0% (↑24.5%)
+[16:47:37.055] [INFO] Heartbeat — Alt: 137.27m | Battery: 15.73V | Health Score: 100.0% | Alert: NORMAL
+[16:47:43.102] [INFO] Heartbeat — Alt: 137.47m | Battery: 15.66V | Health Score: 100.0% | Alert: NORMAL
+[16:47:49.187] [INFO] Heartbeat — Alt: 137.76m | Battery: 15.58V | Health Score: 100.0% | Alert: NORMAL
+[16:47:55.481] [INFO] Heartbeat — Alt: 137.59m | Battery: 15.48V | Health Score: 100.0% | Alert: NORMAL
+[16:48:02.484] [INFO] Heartbeat — Alt: 137.79m | Battery: 15.39V | Health Score: 100.0% | Alert: NORMAL
+[16:48:08.796] [INFO] Heartbeat — Alt: 137.72m | Battery: 15.31V | Health Score: 100.0% | Alert: NORMAL
+[16:48:15.595] [INFO] Heartbeat — Alt: 137.80m | Battery: 15.19V | Health Score: 100.0% | Alert: NORMAL
+[16:48:22.901] [INFO] Heartbeat — Alt: 137.69m | Battery: 15.08V | Health Score: 100.0% | Alert: NORMAL
+[16:48:28.380] [INFO] Heartbeat — Alt: 137.71m | Battery: 15.03V | Health Score: 100.0% | Alert: NORMAL
+[16:48:34.393] [INFO] Heartbeat — Alt: 137.58m | Battery: 14.94V | Health Score: 100.0% | Alert: NORMAL
+[16:48:41.376] [INFO] Heartbeat — Alt: 137.69m | Battery: 14.84V | Health Score: 100.0% | Alert: NORMAL
+[16:48:48.478] [INFO] Heartbeat — Alt: 137.80m | Battery: 14.74V | Health Score: 100.0% | Alert: NORMAL
+[16:48:54.957] [INFO] Heartbeat — Alt: 137.64m | Battery: 14.64V | Health Score: 100.0% | Alert: NORMAL
+[16:49:01.818] [INFO] Heartbeat — Alt: 137.77m | Battery: 14.53V | Health Score: 100.0% | Alert: NORMAL
+[16:49:08.948] [INFO] Heartbeat — Alt: 137.57m | Battery: 14.42V | Health Score: 100.0% | Alert: NORMAL
+[16:49:15.670] [INFO] Heartbeat — Alt: 137.74m | Battery: 14.32V | Health Score: 100.0% | Alert: NORMAL
+[16:49:22.534] [INFO] Heartbeat — Alt: 137.80m | Battery: 14.23V | Health Score: 100.0% | Alert: NORMAL
+[16:49:25.007] [WARN] [ANOMALY DETECTED] BATTERY LOW is active
+[16:49:29.582] [INFO] Heartbeat — Alt: 137.66m | Battery: 14.11V | Health Score: 95.1% | Alert: NORMAL
+[16:49:32.044] [WARN] [SCORE CHANGE] 100.0% → 94.1% (↓5.9%)
+[16:49:34.802] [INFO] Heartbeat — Alt: 137.76m | Battery: 14.06V | Health Score: 92.1% | Alert: NORMAL
+[16:49:38.447] [WARN] [SCORE CHANGE] 94.1% → 89.0% (↓5.0%)
+[16:49:40.915] [INFO] Heartbeat — Alt: 137.78m | Battery: 13.96V | Health Score: 86.4% | Alert: NORMAL
+[16:49:43.587] [WARN] [SCORE CHANGE] 89.0% → 83.9% (↓5.2%)
+[16:49:48.330] [INFO] Heartbeat — Alt: 137.68m | Battery: 13.85V | Health Score: 79.9% | Alert: NORMAL
+[16:49:53.087] [WARN] [SCORE CHANGE] 83.9% → 76.2% (↓7.7%)
+[16:49:54.920] [INFO] [STATE CHANGE] NORMAL → WARNING
+[16:49:54.920] [INFO] Heartbeat — Alt: 137.70m | Battery: 13.76V | Health Score: 74.9% | Alert: WARNING
